@@ -71,7 +71,7 @@ The objects described in the layers array are described with the following prope
 | width | <kbd>number</kbd> | The width of the layer in pixels. |
 | height | <kbd>number</kbd> | The height of the layer in pixels. |
 | conditions | <kbd>object</kbd> | **Optional.** An object describing conditions that must be met for the layer to be drawn. This uses a similar notation to MongoDB Queries. |
-| inputs | <kbd>object</kbd> | **Optional.** An object describing a mapping between inputs and layer properties. The property value is the property to be mapped to and the value is a string representing the name of the input to be mapped from. |
+| inputs | <kbd>object</kbd> | **Optional.** An object describing a mapping between inputs and layer properties. The property key is the property to be mapped to and the value is a string representing the name of the input to be mapped from. |
 
 #### Text Layers
 Text layers additionally have the following properties.
@@ -85,6 +85,8 @@ Text layers additionally have the following properties.
 | wrapText | <kbd>boolean</kbd> | Whether the text should wrap across multiple lines. |
 | scaleText | <kbd>boolean</kbd> | Whether the text should reduce the font size automatically to fit on the layer. |
 | lineSpacing | <kbd>number</kbd> | The Line Spacing of the text. One lines height is equal to the font size multiplied by this number. 1.4 (140%) is a standard line spacing. |
+| textReplace | <kbd>object</kbd> | An object representing text to be replaced. The property key is the search string which will be replaced and the value is the string that will replace it. |
+| fontReplace | <kbd>object</kbd> | An object representing alternative fonts to use in the text. The property key is the seperators used to split the text. Using opening and closing brackets are a good choice `()` `{}` `[]` `<>`. The value is the font string that will be used for text between the seperators. |
 
 #### Image Layers
 Image layers additionally have the following properties.
