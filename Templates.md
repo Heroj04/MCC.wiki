@@ -11,7 +11,8 @@ Every JSON file contains one object with many properties of that object separate
 An Object is described using Curly Braces `{}`.  
 An Array is described using Square Brackets `[]`.  
 A String is described by using Quotation Marks `""`.  
-An Number is described on its own `42`.  
+An Number is described on its own `42` without any quotations.  
+A Boolean is written as either `true` or `false` without any quotations.   
 Example  
 ```json
 {
@@ -53,10 +54,11 @@ The objects described in the inputs array are described with the following prope
 | Property name | Type | Description |
 |:---:|:---:|:---:|
 | name | <kbd>string</kbd> | The name of the field, used in the backend and to link an input to a layer property. |
-| type | <kbd>string</kbd> | The type of input field. Possible values are <kbd>text</kbd>, <kbd>combo</kbd> |
+| type | <kbd>string</kbd> | The type of input field. Possible values are <kbd>text</kbd>, <kbd>combo</kbd>, <kbd>textarea</kbd>, <kbd>checkbox</kbd>. |
 | description | <kbd>string</kbd> | Text that is used to label the input. This is displayed to users. |
 | default | <kbd>variable</kbd> | **Optional.** The default value that is assigned to the input when it is generated. |
 | help | <kbd>string</kbd> | **Optional.** Help text that is displayed just under the input to guide the user one what to put in the field. |
+| halfSize | <kbd>boolean</kbd> | **Optional.** Whether the input is half sized. Two half sized inputs after each other will be put onto the same row. |
 | options | <kbd>array</kbd><kbd>string</kbd> | **Only for combo type.** An array of string representing the options available in a Combo Box. |
 
 ### layers
