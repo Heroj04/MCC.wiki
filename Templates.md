@@ -54,7 +54,7 @@ The objects described in the inputs array are described with the following prope
 | Property name | Type | Description |
 |:---:|:---:|:---:|
 | name | <kbd>string</kbd> | The name of the field, used in the backend and to link an input to a layer property. |
-| type | <kbd>string</kbd> | The type of input field. Possible values are <kbd>text</kbd>, <kbd>combo</kbd>, <kbd>textarea</kbd>, <kbd>checkbox</kbd>. |
+| type | <kbd>string</kbd> | The type of input field. Possible values are <kbd>text</kbd>, <kbd>file</kbd>, <kbd>combo</kbd>, <kbd>textarea</kbd>, <kbd>checkbox</kbd>. |
 | description | <kbd>string</kbd> | Text that is used to label the input. This is displayed to users. |
 | default | <kbd>variable</kbd> | **Optional.** The default value that is assigned to the input when it is generated. |
 | help | <kbd>string</kbd> | **Optional.** Help text that is displayed just under the input to guide the user one what to put in the field. |
