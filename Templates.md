@@ -75,6 +75,12 @@ The objects described in the layers array are described with the following prope
 | conditions | <kbd>object</kbd> | **Optional.** An object describing conditions that must be met for the layer to be drawn. This uses a similar notation to MongoDB Queries. |
 | inputs | <kbd>object</kbd> | **Optional.** An object describing a mapping between inputs and layer properties. The property key is the property to be mapped to and the value is a string representing the name of the input to be mapped from. |
 
+#### Group Layers
+Group layers additionally have the following properties.
+| Property name | Type | Description |
+|:---:|:---:|:---:|
+| layers | <kbd>array</kbd><kbd>object</kbd> | An Array of layer objects (any type including group layers) to be drawn together on a seperate canvas before being drawn to the main canvas. This allows you to perform masking on only certain layers. |
+
 #### Text Layers
 Text layers additionally have the following properties.
 | Property name | Type | Description |
@@ -96,3 +102,17 @@ Image layers additionally have the following properties.
 |:---:|:---:|:---:|
 | url | <kbd>string</kbd> | The URL to the image put on the layer. |
 | scale | <kbd>string</kbd> | The type of scaling to apply to the image if it does not match the layer size. Possible Values are <kbd>fill</kbd>, <kbd>fit</kbd>, <kbd>stretch</kbd>. |
+
+#### Mask Layers
+Mask layers are similar to Image Layers and additionally have the following properties.
+| Property name | Type | Description |
+|:---:|:---:|:---:|
+| url | <kbd>string</kbd> | The URL to the image put on the layer. |
+| scale | <kbd>string</kbd> | The type of scaling to apply to the image if it does not match the layer size. Possible Values are <kbd>fill</kbd>, <kbd>fit</kbd>, <kbd>stretch</kbd>. |
+| operations | <kbd>array</kbd><kbd>string</kbd> | An array of strings indicating Composite Operations to perform using the mask image. [See Options](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/globalCompositeOperation) |
+
+#### Fill Layers
+Fill layers additionally have the following properties.
+| Property name | Type | Description |
+|:---:|:---:|:---:|
+| fillStyle | <kbd>string</kbd> | The fill style of the text layer. A string representing the color of the text. [See More.](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/fillStyle) |
