@@ -94,7 +94,7 @@ Text layers additionally have the following properties.
 | scaleText | <kbd>boolean</kbd> | Whether the text should reduce the font size automatically to fit on the layer. |
 | lineSpacing | <kbd>number</kbd> | The Line Spacing of the text. One lines height is equal to the font size multiplied by this number. 1.4 (140%) is a standard line spacing. |
 | textReplace | <kbd>object</kbd> | An object representing text to be replaced. The property key is the search string which will be replaced and the value is the string that will replace it. |
-| fontReplace | <kbd>object</kbd> | An object representing alternative fonts to use in the text. The property key is the seperators used to split the text. Using opening and closing brackets are a good choice `()` `{}` `[]` `<>`. The value is the font string that will be used for text between the seperators. |
+| fontReplace | <kbd>object</kbd> | An object representing alternative fonts to use in the text. The property key is the seperators used to split the text. Using opening and closing brackets are a good choice `()` `{}` `[]` `<>`. The value is an object containing a "font" property and a "fillStyle" property that will be used for the text between the seperators. |
 
 #### Image Layers
 Image layers additionally have the following properties.
