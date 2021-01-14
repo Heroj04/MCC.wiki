@@ -33,6 +33,7 @@ Example
 |:---:|:---:|:---:|
 | name | <kbd>string</kbd> | A  short description used to identify the template. |
 | author | <kbd>string</kbd> | Your name, used to identify the template. |
+| previewImage | <kbd>string</kbd> | A URL pointing to an image displaying a preview of the template. |
 | width | <kbd>number</kbd> | The width of the output image in pixels. |
 | height | <kbd>number</kbd> | The height of the output image in pixels. |
 | dpi | <kbd>number</kbd> | The desired DPI of the output image. This doesnt actually affect the quality of the image, only what size it prints on paper. |
