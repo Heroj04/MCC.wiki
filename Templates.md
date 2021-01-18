@@ -18,6 +18,7 @@ Example
 {
     "stringProperty": "value",
     "numberProperty": 42,
+    "booleanProperty: true,
     "objectProperty": {
         "propertyInObject": "string"
     },
