@@ -36,7 +36,7 @@ Example
 | previewImage | <kbd>string</kbd> | A URL pointing to an image displaying a preview of the template. |
 | width | <kbd>number</kbd> | The width of the output image in pixels. |
 | height | <kbd>number</kbd> | The height of the output image in pixels. |
-| dpi | <kbd>number</kbd> | The desired DPI of the output image. This doesnt actually affect the quality of the image, only what size it prints on paper. |
+| dpi | <kbd>number</kbd> | The desired DPI of the output image. This doesn't actually affect the quality of the image, only what size it prints on paper. |
 | customFonts | <kbd>array</kbd><kbd>Object</kbd> | An array of objects describing custom font files to load. |
 | inputs | <kbd>array</kbd><kbd>Object</kbd> | An array of objects describing user inputs. Inputs will be generated in the order they are in this array. |
 | layers | <kbd>array</kbd><kbd>Object</kbd> | An array of objects describing layers to be drawn on the image. Layers will be drawn in the reverse order they are in this array i.e., The first layer is drawn last (to be the topmost layer) |
@@ -80,7 +80,7 @@ The objects described in the layers array are described with the following prope
 Group layers additionally have the following properties.
 | Property name | Type | Description |
 |:---:|:---:|:---:|
-| layers | <kbd>array</kbd><kbd>object</kbd> | An Array of layer objects (any type including group layers) to be drawn together on a seperate canvas before being drawn to the main canvas. This allows you to perform masking on only certain layers. |
+| layers | <kbd>array</kbd><kbd>object</kbd> | An Array of layer objects (any type including group layers) to be drawn together on a separate canvas before being drawn to the main canvas. This allows you to perform masking on only certain layers. |
 
 #### Text Layers
 Text layers additionally have the following properties.
@@ -95,7 +95,7 @@ Text layers additionally have the following properties.
 | scaleText | <kbd>boolean</kbd> | Whether the text should reduce the font size automatically to fit on the layer. |
 | lineSpacing | <kbd>number</kbd> | The Line Spacing of the text. One lines height is equal to the font size multiplied by this number. 1.4 (140%) is a standard line spacing. |
 | textReplace | <kbd>object</kbd> | An object representing text to be replaced. The property key is the search string which will be replaced and the value is the string that will replace it. |
-| fontReplace | <kbd>object</kbd> | An object representing alternative fonts to use in the text. The property key is the seperators used to split the text. Using opening and closing brackets are a good choice `()` `{}` `[]` `<>`. The value is an object containing a "font" property and a "fillStyle" property that will be used for the text between the seperators. |
+| fontReplace | <kbd>object</kbd> | An object representing alternative fonts to use in the text. The property key is the separators used to split the text. Using opening and closing brackets are a good choice `()` `{}` `[]` `<>`. The value is an object containing properties in the table below. |
 
 ##### fontReplace
 The fontReplace object has the following properties.
