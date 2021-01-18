@@ -97,6 +97,13 @@ Text layers additionally have the following properties.
 | textReplace | <kbd>object</kbd> | An object representing text to be replaced. The property key is the search string which will be replaced and the value is the string that will replace it. |
 | fontReplace | <kbd>object</kbd> | An object representing alternative fonts to use in the text. The property key is the seperators used to split the text. Using opening and closing brackets are a good choice `()` `{}` `[]` `<>`. The value is an object containing a "font" property and a "fillStyle" property that will be used for the text between the seperators. |
 
+##### fontReplace
+The fontReplace object has the following properties.
+| Property name | Type | Description |
+|:---:|:---:|:---:|
+| font | <kbd>string</kbd> | The font the enclosed text will be written in. Uses [CSS Font Formatting](https://developer.mozilla.org/en-US/docs/Web/CSS/font).  |
+| fillStyle | <kbd>string</kbd> | The fill style of the enclosed text. A string representing the color of the text. [See More.](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/fillStyle)  |
+
 #### Image Layers
 Image layers additionally have the following properties.
 | Property name | Type | Description |
@@ -116,4 +123,4 @@ Mask layers are similar to Image Layers and additionally have the following prop
 Fill layers additionally have the following properties.
 | Property name | Type | Description |
 |:---:|:---:|:---:|
-| fillStyle | <kbd>string</kbd> | The fill style of the text layer. A string representing the color of the text. [See More.](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/fillStyle) |
+| fillStyle | <kbd>string</kbd> | The fill style of the fill layer. A string representing the color that will fill the entire layer. [See More.](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/fillStyle) |
